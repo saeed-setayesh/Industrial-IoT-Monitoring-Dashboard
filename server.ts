@@ -1,5 +1,4 @@
-import { config } from "dotenv";
-config({ path: ".env.local" });
+import "./src/lib/env";
 import { createServer } from "http";
 import { parse } from "url";
 import next from "next";
@@ -16,7 +15,7 @@ import { db } from "./src/lib/db";
 import { sensorReadings } from "./src/lib/db/schema";
 
 const dev = process.env.NODE_ENV !== "production";
-const hostname = "localhost";
+const hostname = dev ? "localhost" : "0.0.0.0";
 const port = parseInt(process.env.PORT || "3000", 10);
 
 const app = next({ dev, hostname, port });

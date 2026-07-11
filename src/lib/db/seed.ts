@@ -1,5 +1,4 @@
-import { config } from "dotenv";
-config({ path: ".env.local" });
+import "../env";
 import { db } from "./index";
 import { thresholds } from "./schema";
 import { DEFAULT_THRESHOLDS, SENSOR_TYPES } from "../constants";

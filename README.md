@@ -50,8 +50,16 @@ Open [http://localhost:3000](http://localhost:3000) for the live dashboard.
 ## Environment Variables
 
 ```
-DATABASE_URL=postgresql://postgres:1378@localhost:5432/iot_dashboard
+DATABASE_URL=postgresql://postgres:PASSWORD@HOST:PORT/railway
 ```
+
+## Railway Deployment
+
+Railway injects env vars directly — **do not** rely on `.env.local` in production.
+
+1. Set `DATABASE_URL` in Railway **Variables** (use the Postgres service connection URL)
+2. Push and redeploy — Railway runs `npm run build` then `npm start`
+3. Run schema once locally against Railway: `npm run db:push && npm run db:seed`
 
 ## Scripts
 
