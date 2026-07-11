@@ -2,6 +2,9 @@
 
 Real-time industrial sensor monitoring built with Next.js, PostgreSQL, Drizzle ORM, and Tailwind CSS.
 
+
+Live Demo: https://industrial-iot-monitoring-dashboard-production.up.railway.app/
+
 ## Features
 
 - **Live sensor stream** — Temperature, pressure, and vibration data via WebSocket
